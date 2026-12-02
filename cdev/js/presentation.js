@@ -348,8 +348,8 @@ SC.forEach((sc,i)=>{
   sc.pd=sc.pd?sc.pd:ids.length===1?300:ids.length===2?240:ids.length>=4?170:200;
   if(sc.items){
     const p=document.createElement('div');p.className='panel';
-    p.style.left=(sc.kind==='chrono'?(sc.dive?760:1040):sc.kind==='now'?730:960)+'px';
-    if(sc.kind==='chrono'&&sc.dive)p.style.width='760px';
+    p.style.left=(sc.kind==='chrono'?(sc.dive?830:1040):sc.kind==='now'?730:960)+'px';
+    if(sc.kind==='chrono'&&sc.dive)p.style.width='700px';
     if(sc.kind==='now'){p.style.width='840px';p.style.setProperty('--c1','380px')}
     if(sc.kind==='sum'){p.style.left='880px';p.style.width='680px'}
     if(sc.kind==='all'){p.style.left='920px';p.style.width='660px';p.style.setProperty('--c1','300px');p.style.setProperty('--fs','34px')}
@@ -360,7 +360,7 @@ SC.forEach((sc,i)=>{
       const b=document.createElement('div');
       if(it.k==='ex'||it.k==='st'){b.className='rex'+(it.k==='st'?' st':'');b.innerHTML='<small></small><p></p>';b.querySelector('small').textContent=it.who;b.querySelector('p').textContent=it.t}
       else if(it.k==='q'){b.className='rq';b.innerHTML='<p></p><small></small>';b.querySelector('p').textContent=it.t;b.querySelector('small').textContent=it.who}
-      else if(it.k==='hl'){b.className='rhl';b.style.whiteSpace='pre-line';b.textContent=it.t}
+      else if(it.k==='hl'){b.className='rhl';b.style.whiteSpace='pre-line';b.textContent=it.t;if(/^Some of it was good/.test(it.t))b.style.fontStyle='italic'}
       else if(it.k==='sy'){b.className='rsy';b.innerHTML='<small></small><p></p>';b.querySelector('small').textContent=RINGS[it.ring].name+'SYSTEM';b.querySelector('small').style.color=RINGS[it.ring].col;b.querySelector('p').textContent=it.t}
       else if(it.k==='pr'){b.className='rpair'+(it.lab?' lab':'');b.innerHTML='<span class="a"></span><span class="s">/</span><span class="b"></span>';b.querySelector('.a').textContent=it.a;b.querySelector('.b').textContent=it.b}
       flow.appendChild(b);sc.bits.push(b);
