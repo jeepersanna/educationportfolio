@@ -1000,3 +1000,13 @@ canvas{position:absolute;left:0;top:0;width:1600px;height:900px;pointer-events:n
 #ui button{font:inherit;letter-spacing:.06em;background:#1d1640;color:#FBF4E8;border:1px solid #3b3270;border-radius:4px;padding:6px 10px;cursor:pointer}
 #ui button:focus-visible{outline:2px solid #FFD23F}
 body.clean #ui{display:none}:fullscreen #ui{display:none}
+
+/* Dec 1: more open body text (Anna) */
+.rhl{font-weight:350;line-height:1.5;letter-spacing:.01em}
+.rex p{font-weight:350;line-height:1.4;letter-spacing:.01em}
+.rex.st p{line-height:1.45}
+.rq p{font-weight:350;line-height:1.45;letter-spacing:.01em}
+.rsy p{font-weight:350;line-height:1.4;letter-spacing:.01em}
+.rex small{margin-bottom:10px}
+.flow{gap:36px}
+.flow.tight{gap:26px}
