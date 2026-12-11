@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Is This City Built For? | Anna Danielson</title>
+<meta name="description" content="A survey by Anna Danielson of 142 San Francisco parents on what limits kids' freedom to play, hang out, and get around without an adult, and what would help.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anna Danielson">
+<meta property="og:title" content="Who Is This City Built For? | Anna Danielson">
+<meta property="og:description" content="A survey by Anna Danielson of 142 San Francisco parents on what limits kids' freedom to play, hang out, and get around without an adult, and what would help.">
+<meta property="og:url" content="https://annadanielson.site/who-is-this-city-built-for.html">
+<meta property="og:image" content="https://annadanielson.site/assets/og/og-kids-city.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Who Is This City Built For? | Anna Danielson">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(/\/(index\.html)?$/.test(location.pathname)&&sessionStorage.getItem('ad-intro')!=='1'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('splash')}catch(e){}</script>
+<script src="assets/motion.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Anna Danielson, home">
+      <img src="assets/mark-small.svg" alt="" width="40" height="40">
+      <span class="wordmark">Anna <span class="dot">&bull;</span> Danielson</span>
+    </a>
+    <nav aria-label="Main" class="main-nav">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu <span class="burger" aria-hidden="true"><i></i><i></i></span></button>
+    <ul class="nav" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has cur"><a class="dd-link" href="work.html">Work</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-work" aria-label="Show Work pages"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><ul class="dd" id="dd-work"><li><a href="work.html"><b>Overview</b><small>All my work in one place</small></a></li><li><a href="research.html" class="here"><b>Research</b><small>Studies in my own neighborhoods</small></a></li><li><a href="design.html"><b>Design</b><small>School and community design</small></a></li></ul></li>
+      <li class="has"><a class="dd-link" href="about.html">About</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-about" aria-label="Show About pages"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><ul class="dd" id="dd-about"><li><a href="about.html"><b>Overview</b><small>Where I stand and where it comes from</small></a></li><li><a href="philosophy.html"><b>Philosophy of education</b><small>What I believe about how kids learn</small></a></li><li><a href="community.html"><b>Community organizing</b><small>A decade with SF families</small></a></li></ul></li>
+      <li class="has"><a class="dd-link" href="families.html">For families</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-for-families" aria-label="Show For families pages"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><ul class="dd" id="dd-for-families"><li><a href="families.html"><b>Overview</b><small>Everything for families in one place</small></a></li><li><a href="glossary.html"><b>Getting involved at school</b><small>Plain answers for new parents</small></a></li><li><a href="resources.html"><b>Resources for SF families</b><small>Crisis lines, immigration, food, enrollment</small></a></li><li><a href="toolkit.html"><b>Family meeting toolkit</b><small>Printable guides for meetings</small></a></li></ul></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<script>
+(function(){
+  var nav=document.querySelector('.main-nav'); if(!nav) return;
+  var btns=nav.querySelectorAll('.dd-btn'), tog=nav.querySelector('.menu-toggle');
+  function closeAll(except){ btns.forEach(function(b){ if(b!==except){ b.setAttribute('aria-expanded','false'); b.parentNode.classList.remove('open'); } }); }
+  btns.forEach(function(b){ b.addEventListener('click',function(){
+    var li=b.parentNode; if(li.dataset.hov){ delete li.dataset.hov; return; }
+    var o=b.getAttribute('aria-expanded')==='true'; closeAll(b);
+    b.setAttribute('aria-expanded',String(!o)); b.parentNode.classList.toggle('open',!o); }); });
+  tog.addEventListener('click',function(){ var o=tog.getAttribute('aria-expanded')==='true';
+    tog.setAttribute('aria-expanded',String(!o)); document.documentElement.classList.toggle('menu-open',!o); });
+  document.addEventListener('click',function(e){ if(!nav.contains(e.target)) closeAll(); });
+  // Hover on computers: open right away, close after a short pause so the mouse can travel to the panel
+  if(window.matchMedia('(hover: hover)').matches){
+    nav.querySelectorAll('.has').forEach(function(li){
+      var t, b=li.querySelector('.dd-btn');
+      li.addEventListener('mouseenter',function(){ if(window.innerWidth<761) return; clearTimeout(t); closeAll(b); if(!li.classList.contains('open')) li.dataset.hov='1'; b.setAttribute('aria-expanded','true'); li.classList.add('open'); });
+      li.addEventListener('mouseleave',function(){ if(window.innerWidth<761) return; delete li.dataset.hov; t=setTimeout(function(){ b.setAttribute('aria-expanded','false'); li.classList.remove('open'); },350); });
+    });
+  }
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ var open=nav.querySelector('.has.open .dd-btn'); closeAll();
+    if(document.documentElement.classList.contains('menu-open')){ document.documentElement.classList.remove('menu-open'); tog.setAttribute('aria-expanded','false'); tog.focus(); } else if(open) open.focus(); } });
+})();
+</script>
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="crumb"><a href="work.html">Work</a><span class="sep">/</span><a href="research.html">Research</a></p>
+    <h1 id="page-title" class="long-title">Who is this city built for?</h1>
+    <p>A survey of 142 San Francisco parents on kids&rsquo; freedom to play, hang out, and get around without an adult.</p>
+  </div>
+</section>
+
+<main id="main">  <section aria-label="Study">
+    <div class="wrap">
+      <article class="project study">
+        <div class="project-meta">
+          <span class="status done">Completed</span>
+          <dl>
+          <dt>Course</dt><dd>SOC 21, Introduction to Research Methods, CCSF, Fall 2026</dd>
+          <dt>Site</dt><dd>San Francisco families</dd>
+          <dt>Methods</dt><dd>Online survey of 142 parents and caregivers in English, Spanish, and Chinese, built from three parent interviews. Counts and percentages, Fisher&rsquo;s exact tests, and coded written comments.</dd>
+        </dl>
+        </div>
+        <div class="project-body">
+          <h2>Whose city is it?</h2>
+          <p>As a parent of two kids in San Francisco, I&rsquo;ve noticed a lot of hesitation in parents, myself included, about letting kids move around the city on their own. Kids here get much less of that freedom than I had growing up. Many families don&rsquo;t have a yard, and city streets aren&rsquo;t safe for the youngest kids to run or learn to ride bikes.</p>
+          <p>By freedom I mean a kid&rsquo;s freedom to choose what they do, who they do it with, and when, plus the chance to move around and spend time outdoors. I asked: <strong>What limits San Francisco kids&rsquo; freedom to play, hang out, and get around without an adult, and what would help them have more?</strong></p>
+          <p>I came in expecting a culture problem: adults setting too many rules in the name of safety. I read the question through conflict theory (who the city is built for, and who carries the cost), symbolic interactionism (how parents define &ldquo;ready&rdquo;), and a youth liberation lens, which treats age as a line of power and kids as people with their own claim to the city. That lens asks what kids themselves want, and treats their voices as evidence. Seen this way, a kid who never goes out alone isn&rsquo;t only being protected. They&rsquo;re also being kept out of the city.</p>
+
+          <h2>How I asked</h2>
+          <p>The survey grew out of my <a href="kids-places.html">interviews with three parents</a>. Each theme from those interviews became survey questions, from free afternoons to phones and smartwatches to riding Muni and BART. &ldquo;Freedom&rdquo; was too abstract to ask about directly, since parents tend to answer &ldquo;enough for their age.&rdquo; Instead I asked about concrete things: what the kid is allowed to do without an adult, how many days they actually go out, who decides, and how often they ask for more.</p>
+          <p>The survey ran from November 16 to December 5, 2026, in English, Spanish, and Chinese. Native speakers proofread the translations, and parents at my kids&rsquo; school shared them in their own language groups. I shared it through school, sports, and forest-school family groups and a large parent group online. In all, 142 parents and caregivers answered, each about one kid age 5 to 17.</p>
+
+          <h2>What I found</h2>
+          <div class="stats-row">
+            <div><b class="pink">78%</b><span>of kids 5 to 10 went nowhere without an adult in a typical week</span></div>
+            <div><b class="teal">89%</b><span>of parents said this freedom matters</span></div>
+            <div><b class="pink">64%</b><span>said safer crossings and slower traffic would help</span></div>
+            <div><b class="teal">71% vs 31%</b><span>wanted less violence or harassment, families under $100k compared with $250k+</span></div>
+          </div>
+
+          <h3>Most kids under 11 get no time on their own</h3>
+          <p>For most kids under 11 in this sample, a typical week held no time at all without an adult. Being allowed isn&rsquo;t the same as going: of the kids 5 to 10 who were allowed to do at least one thing alone, 62% still went nowhere alone that week. Almost nine in ten parents said this freedom matters, yet more than half of those parents reported zero days out. Adults decide when a kid is ready, and for most kids under 11 the answer in practice is &ldquo;not yet.&rdquo;</p>
+          <figure class="cols-fig" aria-labelledby="age-cap">
+            <p class="bar-head">Out without an adult at least one day a week</p>
+            <div class="cols">
+              <div class="col k-pink" style="--v:12"><img src="assets/research/kids-walking.svg" alt="A small kid walking hand in hand with an adult" style="--w:44%"><span class="col-bar"></span></div>
+              <div class="col k-pink" style="--v:32"><img src="assets/research/kids-scooter.svg" alt="A kid in a helmet riding a scooter" style="--w:37%"><span class="col-bar"></span></div>
+              <div class="col k-teal" style="--v:85"><img src="assets/research/kids-friends.svg" alt="Two kids with backpacks walking and talking" style="--w:50%"><span class="col-bar"></span></div>
+              <div class="col k-teal" style="--v:93"><img src="assets/research/kids-bus.svg" alt="A Muni bus" style="--w:96%"><span class="col-bar"></span></div>
+            </div>
+            <div class="col-labels">
+              <div><b class="col-pct">12%</b><span>Ages 5 to 7</span></div>
+              <div><b class="col-pct">32%</b><span>Ages 8 to 10</span></div>
+              <div><b class="col-pct">85%</b><span>Ages 11 to 13</span></div>
+              <div><b class="col-pct">93%</b><span>Ages 14 to 17</span></div>
+            </div>
+            <figcaption id="age-cap">Share of kids who went somewhere without an adult on at least one day in a typical week, by age (49, 44, 34, and 15 kids). Illustrations by me.</figcaption>
+          </figure>
+          <p>The top limits were the kid&rsquo;s age or readiness (63%), traffic (63%), and worry about someone harming or harassing them (48%). Traffic also came up in half of parents&rsquo; written comments. One parent put it simply: &ldquo;So much of it is driving/unsafe drivers.&rdquo;</p>
+
+          <h3>Kids make freedom together</h3>
+          <p>Where parents said it was rare to see kids this age out without adults, 24% of kids went out alone in a typical week. Where it was common, 85% did. The parent of a 5-year-old explained why: &ldquo;no other families let their five year olds do that, so it would just be my daughter alone.&rdquo; Places mattered too: 52% of kids with a free place nearby went out weekly, compared with 19% without one.</p>
+          <figure class="hop-fig" aria-labelledby="hop-cap">
+            <div class="hop-stage">
+              <img src="assets/research/kids-hopscotch.jpg" alt="Three kids playing hopscotch together on a patch of grass, with a parent quote: no other families let their five year olds do that, so it would just be my daughter alone." width="2400" height="1500">
+              <div class="hop-nums">
+                <div class="hop-n teal" style="--v:85"><b class="hop-num">85%</b><small>Common</small><span>to see kids out alone</span><i class="hop-bar"><i></i></i></div>
+                <div class="hop-n pink" style="--v:24"><b class="hop-num">24%</b><small>Rare</small><span>to see kids out alone</span><i class="hop-bar"><i></i></i></div>
+              </div>
+            </div>
+            <figcaption id="hop-cap">Kids went out where other kids were out: 85% where it&rsquo;s common to see kids out alone, 24% where it&rsquo;s rare. Illustration by me.</figcaption>
+          </figure>
+          <p>That makes kids&rsquo; freedom work like a commons. One family letting go does little if their kid walks out to an empty street. Many families letting go together can change what a block feels like.</p>
+
+          <h3>Families carry what the city should</h3>
+          <p>Asked what had already made it easier, parents named things a household does: practice, confidence in their kid&rsquo;s judgment, a phone or smartwatch. Asked what would help now, they named public things: safer crossings, less violence and harassment, free places, and trusted adults nearby. Friends to go with ranked high on both lists.</p>
+          <figure class="bar-fig pair-fig" aria-labelledby="help-cap">
+            <p class="bar-key"><span class="key-was">Already helped</span><span class="key-would">Would help now</span></p>
+            <ul class="hbars pairs">
+              <li><span class="hb-label">Safer crossings, slower traffic, bike routes</span><span class="hb-pair"><span class="hb-track was"><i style="--v:25%"></i></span><b>25%</b><span class="hb-track would"><i style="--v:64%"></i></span><b>64%</b></span></li>
+              <li><span class="hb-label">Friends to go with, more kids out</span><span class="hb-pair"><span class="hb-track was"><i style="--v:44%"></i></span><b>44%</b><span class="hb-track would"><i style="--v:47%"></i></span><b>47%</b></span></li>
+              <li><span class="hb-label">Less risk of violence or harassment</span><span class="hb-pair"><span class="hb-track was"><i style="--v:16%"></i></span><b>16%</b><span class="hb-track would"><i style="--v:47%"></i></span><b>47%</b></span></li>
+              <li><span class="hb-label">More free, welcoming places nearby</span><span class="hb-pair"><span class="hb-track was"><i style="--v:25%"></i></span><b>25%</b><span class="hb-track would"><i style="--v:44%"></i></span><b>44%</b></span></li>
+              <li><span class="hb-label">More trusted people or places to turn to</span><span class="hb-pair"><span class="hb-track was"><i style="--v:25%"></i></span><b>25%</b><span class="hb-track would"><i style="--v:37%"></i></span><b>37%</b></span></li>
+              <li><span class="hb-label">More practice in the neighborhood</span><span class="hb-pair"><span class="hb-track was"><i style="--v:44%"></i></span><b>44%</b><span class="hb-track would"><i style="--v:36%"></i></span><b>36%</b></span></li>
+              <li><span class="hb-label">More confidence in the kid&rsquo;s judgment</span><span class="hb-pair"><span class="hb-track was"><i style="--v:42%"></i></span><b>42%</b><span class="hb-track would"><i style="--v:27%"></i></span><b>27%</b></span></li>
+              <li><span class="hb-label">A phone or smartwatch</span><span class="hb-pair"><span class="hb-track was"><i style="--v:35%"></i></span><b>35%</b><span class="hb-track would"><i style="--v:16%"></i></span><b>16%</b></span></li>
+              <li><span class="hb-label">Less judgment from other adults</span><span class="hb-pair"><span class="hb-track was"><i style="--v:4%"></i></span><b>4%</b><span class="hb-track would"><i style="--v:14%"></i></span><b>14%</b></span></li>
+            </ul>
+            <figcaption id="help-cap">What parents said already made it easier (check all that apply) compared with what would help now (up to five). Percent of all 142 parents.</figcaption>
+          </figure>
+          <p>Streets built to move cars, long work hours, and schools that scatter friends across the city are shared conditions that no single family controls. The work of managing them still falls on each household, which means each family carries the work of a city that wasn&rsquo;t built for kids. As one parent wrote, &ldquo;the city&rsquo;s all driveways and traffic, there isn&rsquo;t a neighborhood-facing space for play.&rdquo;</p>
+
+          <h3>Same streets, different dangers</h3>
+          <p>Income shaped which danger felt real. Families under $250,000 were more than twice as likely to say less violence or harassment would help. That line matters here: by California&rsquo;s 2026 limits, a family of four in San Francisco counts as low income up to $168,100.</p>
+          <figure class="bar-fig" aria-labelledby="income-cap">
+            <p class="bar-head">&ldquo;Less risk of violence or harassment&rdquo; would help</p>
+            <ul class="hbars">
+              <li class="k-pink"><span class="hb-label">Under $100,000 <small>21 families</small></span><span class="hb-track"><i style="--v:71%"></i></span><b>71%</b></li>
+              <li class="k-pink"><span class="hb-label">$100,000 to $249,999 <small>40 families</small></span><span class="hb-track"><i style="--v:68%"></i></span><b>68%</b></li>
+              <li class="k-gray"><span class="hb-label">$250,000 or more <small>59 families</small></span><span class="hb-track"><i style="--v:31%"></i></span><b>31%</b></li>
+            </ul>
+            <figcaption id="income-cap">Share of parents in each household income group who chose less violence or harassment as something that would help (p &lt; .001). 22 parents didn&rsquo;t give an income.</figcaption>
+          </figure>
+          <p>Families at the top more often worried that other adults would judge them (25% compared with 7%). Families below more often worried that other adults would harm their kids. Money didn&rsquo;t clearly buy kids more freedom. What differed was how dangerous the street felt.</p>
+
+          <h2>What the city owes kids</h2>
+          <p>I expected to find a culture of fear. What I found was more complicated. Parents&rsquo; worries came mostly from what they had seen locally (58%), more than the news (31%) or social media (16%), at every income level. Most of these parents aren&rsquo;t choosing control. They want something their streets don&rsquo;t yet allow.</p>
+          <p>Culture still shows up in how parents define &ldquo;ready.&rdquo; Readiness was a top limit, and practice was one of the top things that had helped. A kid who never practices never looks ready.</p>
+          <p>Through a youth liberation lens, the problem isn&rsquo;t only cautious parents. The city&rsquo;s streets, schedules, and public spaces are designed by adults for adults, and kids have no vote in any of them. That design isn&rsquo;t neutral. When kids can&rsquo;t reach friends, parks, or open space on their own, they lose the free play and movement that build health, confidence, and problem solving. These parents&rsquo; answers point toward safer crossings on the corridors they named, free places kids can reach on their own, trusted adults in public space, and families letting kids out together.</p>
+
+          <h2>Missing: kids&rsquo; own voices</h2>
+          <ul class="clean">
+            <li>Every answer is a parent speaking for a kid. Half of parents said their kid rarely or never asks for more freedom. That could mean kids are content, or that they&rsquo;ve stopped asking. Only kids can say which, and this survey, like the city itself, spoke for them through adults.</li>
+            <li><strong>Next:</strong> ask kids and teens directly, with consent, what they want to do on their own and what stands in their way, treating them as people with their own claim to the city, plan outreach with Spanish- and Chinese-speaking families from the start, and test collective changes, like families on one block agreeing to let kids out at the same time.</li>
+            <li>This is a convenience sample from my own networks, so it describes the parents who answered, not all San Francisco families. It leans high income (42% at $250,000 or more) and English speaking (92%), and parents of teens were few.</li>
+            <li>Income and language overlap, so I can&rsquo;t separate them. The patterns show associations, not causes.</li>
+          </ul>
+
+          <p>This is round two of <a href="kids-places.html">Where do kids get to just exist?</a>, which started with three parent interviews.</p>
+          <p class="read-full"><a href="who-is-this-city-built-for-paper.html">Read the full paper &rarr;</a></p>
+          <p class="note">The survey was anonymous. Parents&rsquo; quotes come from written comments and are shared without identifying details.</p>
+          <p class="read-full"><a href="research.html">&larr; Back to research</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+<script>
+/* Charts fill in and numbers count up when they scroll into view */
+(function(){
+  try{ if(matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return; }catch(e){ return; }
+  var root=document.documentElement; root.classList.add('chart-anim');
+  var sel='.stats-row b, .hbars b, .col-pct, .hop-num';
+  function count(el,delay){
+    var txt=el.textContent, t0=null, dur=1100;
+    function step(t){ if(t0===null) t0=t; var k=Math.min(1,Math.max(0,(t-t0-delay)/dur)); k=1-Math.pow(1-k,3);
+      el.textContent=txt.replace(/\d+/g,function(n){ return Math.round(n*k); });
+      if(k<1) requestAnimationFrame(step); else el.textContent=txt; }
+    el.textContent=txt.replace(/\d+/g,'0'); requestAnimationFrame(step);
+  }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(!e.isIntersecting) return; var f=e.target; io.unobserve(f);
+    f.classList.add('go'); f.querySelectorAll(sel).forEach(function(el,i){ count(el, i*90); }); }); },{threshold:.35});
+  document.querySelectorAll('.stats-row, .bar-fig, .cols-fig, .hop-fig').forEach(function(f){
+    f.querySelectorAll('.hbars li, .col, .col-labels > div, .stats-row > div, .hop-n').forEach(function(el,i){ el.style.setProperty('--d',(i*90)+'ms'); });
+    io.observe(f); });
+})();
+</script>
+</main>
+<footer class="site-footer footer-signoff" id="contact">
+  <div class="footer-fan" aria-hidden="true"><img src="assets/footer-fan.svg" alt="" width="120" height="64"></div>
+  <div class="wrap footer-center">
+    <img class="footer-mark" src="assets/mark-small.svg" alt="" width="72" height="72">
+    <p class="wordmark footer-name">Anna <span class="dot">&bull;</span> Danielson</p>
+    <p class="footer-tag">Sociology &bull; Child Development &bull; Education</p>
+    <a class="open-chip" href="index.html#open-to-work"><i></i>Open to work</a>
+    <p class="social">
+        <a href="https://www.linkedin.com/in/anna-danielson" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor"/><circle cx="7.5" cy="7.6" r="1.6" fill="#120C2E"/><rect x="6.1" y="10" width="2.8" height="8" fill="#120C2E"/><path d="M11 10h2.7v1.2c.5-.8 1.5-1.4 2.8-1.4 2.2 0 3 1.4 3 3.7V18h-2.8v-4c0-1.1-.3-1.9-1.4-1.9s-1.6.8-1.6 1.9v4H11z" fill="#120C2E"/></svg>
+        </a>
+        <a href="https://www.instagram.com/annadanielson.sf/" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:annajhoop@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 7l8.5 6.2L20.5 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+    </p>
+    <p class="small land">I live and work on the unceded homeland of the Ramaytush Ohlone,<br>the original peoples of the San Francisco Peninsula.</p>
+    <p class="small land-links"><a href="https://www.ramaytush.org/">Association of Ramaytush Ohlone</a> &middot; <a href="https://ramaytush.kindful.com/?campaign=1199658">Yunakin Land Tax</a> &middot; <a href="https://sogoreate-landtrust.org/">Sogorea Te&rsquo; Land Trust</a> &middot; <a href="https://sogoreate-landtrust.org/shuumi-land-tax/">Shuumi Land Tax</a></p>
+    <p class="small">San Francisco &nbsp;&middot;&nbsp; &copy; 2026 Anna Danielson</p>
+  </div>
+</footer>
+</body>
+</html>
