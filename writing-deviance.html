@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflections from SOC 2: Deviance and Crime | Anna Danielson</title>
+<meta name="description" content="What a deviance and crime class taught me about labels, social bonds, and who gets to decide what counts as bad.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anna Danielson">
+<meta property="og:title" content="Reflections from SOC 2: Deviance and Crime | Anna Danielson">
+<meta property="og:description" content="What a deviance and crime class taught me about labels, social bonds, and who gets to decide what counts as bad.">
+<meta property="og:url" content="https://annadanielson.site/writing-deviance.html">
+<meta property="og:image" content="https://annadanielson.site/assets/og/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anna Danielson: Sociology, Child Development, Education">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(/\/(index\.html)?$/.test(location.pathname)&&sessionStorage.getItem('ad-intro')!=='1'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('splash')}catch(e){}</script>
+<script src="assets/motion.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Anna Danielson, home">
+      <img src="assets/mark-small.svg" alt="" width="40" height="40">
+      <span class="wordmark">Anna <span class="dot">&bull;</span> Danielson</span>
+    </a>
+    <nav aria-label="Main" class="main-nav">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu <span class="burger" aria-hidden="true"><i></i><i></i></span></button>
+    <ul class="nav" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has cur"><a class="dd-link" href="work.html">Work</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-work" aria-label="Show Work pages"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><ul class="dd" id="dd-work"><li><a href="work.html"><b>Overview</b><small>All my work in one place</small></a></li><li><a href="research.html"><b>Research</b><small>Studies in my own neighborhoods</small></a></li><li><a href="writing.html" class="here"><b>Writing</b><small>Essays and reflections</small></a></li><li><a href="design.html"><b>Design</b><small>School and community design</small></a></li></ul></li>
+      <li class="has"><a class="dd-link" href="about.html">About</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-about" aria-label="Show About pages"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><ul class="dd" id="dd-about"><li><a href="about.html"><b>Overview</b><small>Where I stand and where it comes from</small></a></li><li><a href="philosophy.html"><b>Philosophy of education</b><small>What I believe about how kids learn</small></a></li><li><a href="community.html"><b>Community organizing</b><small>A decade with SF families</small></a></li></ul></li>
+      <li class="has"><a class="dd-link" href="families.html">For families</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-for-families" aria-label="Show For families pages"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><ul class="dd" id="dd-for-families"><li><a href="families.html"><b>Overview</b><small>Everything for families in one place</small></a></li><li><a href="glossary.html"><b>Getting involved at school</b><small>Plain answers for new parents</small></a></li><li><a href="resources.html"><b>Resources for SF families</b><small>Crisis lines, immigration, food, enrollment</small></a></li><li><a href="toolkit.html"><b>Family meeting toolkit</b><small>Printable guides for meetings</small></a></li></ul></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<script>
+(function(){
+  var nav=document.querySelector('.main-nav'); if(!nav) return;
+  var btns=nav.querySelectorAll('.dd-btn'), tog=nav.querySelector('.menu-toggle');
+  function closeAll(except){ btns.forEach(function(b){ if(b!==except){ b.setAttribute('aria-expanded','false'); b.parentNode.classList.remove('open'); } }); }
+  btns.forEach(function(b){ b.addEventListener('click',function(){
+    var li=b.parentNode; if(li.dataset.hov){ delete li.dataset.hov; return; }
+    var o=b.getAttribute('aria-expanded')==='true'; closeAll(b);
+    b.setAttribute('aria-expanded',String(!o)); b.parentNode.classList.toggle('open',!o); }); });
+  tog.addEventListener('click',function(){ var o=tog.getAttribute('aria-expanded')==='true';
+    tog.setAttribute('aria-expanded',String(!o)); document.documentElement.classList.toggle('menu-open',!o); });
+  document.addEventListener('click',function(e){ if(!nav.contains(e.target)) closeAll(); });
+  // Hover on computers: open right away, close after a short pause so the mouse can travel to the panel
+  if(window.matchMedia('(hover: hover)').matches){
+    nav.querySelectorAll('.has').forEach(function(li){
+      var t, b=li.querySelector('.dd-btn');
+      li.addEventListener('mouseenter',function(){ if(window.innerWidth<761) return; clearTimeout(t); closeAll(b); if(!li.classList.contains('open')) li.dataset.hov='1'; b.setAttribute('aria-expanded','true'); li.classList.add('open'); });
+      li.addEventListener('mouseleave',function(){ if(window.innerWidth<761) return; delete li.dataset.hov; t=setTimeout(function(){ b.setAttribute('aria-expanded','false'); li.classList.remove('open'); },350); });
+    });
+  }
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ var open=nav.querySelector('.has.open .dd-btn'); closeAll();
+    if(document.documentElement.classList.contains('menu-open')){ document.documentElement.classList.remove('menu-open'); tog.setAttribute('aria-expanded','false'); tog.focus(); } else if(open) open.focus(); } });
+})();
+</script>
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="crumb"><a href="work.html">Work</a><span class="sep">/</span><a href="writing.html">Writing</a></p>
+    <p class="eyebrow on-dark">Course reflection &middot; Power and movements</p>
+    <h1 id="page-title" class="piece-title long-title">Reflections from SOC 2: Deviance and Crime</h1>
+    <p>City College of San Francisco &middot; Fall 2026</p>
+  </div>
+</section>
+
+<main id="main">
+  <section aria-label="Text">
+    <div class="wrap">
+      <article class="reading">
+          <p>This fall I took Deviance and Crime at City College. I came in with strong opinions about race, class and policing, but I didn’t always have the language to back them up. Most of the class took what I already believed and gave it more depth, which is honestly what I wanted from it. It was satisfying to find out that a lot of my instincts already had names and research behind them.</p>
+          <p>What I didn’t plan on was learning the most from a theory I disagreed with.</p>
+
+          <h2>Arguing with Hirschi</h2>
+          <p>Most theories of crime ask why people break rules. Travis Hirschi’s social bond theory flips that around and asks why most people don’t. His answer is that people with strong ties to family, work, school and conventional beliefs have too much to lose.</p>
+          <p>For our second exam we had to apply his theory to a character. I practiced with Jax Teller from <em>Sons of Anarchy</em> before I settled on Raylan Givens from <em>Justified</em>, and having both made the comparison clearer.</p>
+          <p>Jax has plenty of bonds. He’s attached to his mom, his sons, his wife, his best friend and the club, which counts as family too. Leaving could cost him his status, his brotherhood and possibly his life. All of his time goes to club business, and he believes deeply in the club’s code (loyalty, no ratting, votes at the table). Almost every one of those bonds pulls him toward crime. Hirschi explains part of Jax, since his bonds to conventional society are weak, but the idea that people learn crime from the groups closest to them explains more. The club taught him its definitions of right and wrong from childhood. His life was conventional for the world he grew up in.</p>
+          <p>Raylan was harder. He’s a deputy U.S. marshal with strong bonds to his badge, and the show opens with him giving a gunman 24 hours to leave Miami, then shooting him in a restaurant when he doesn’t. Hirschi explains why Raylan doesn’t become a criminal. He doesn’t explain the lawman Raylan becomes, or why his violence never gets called crime. That’s a question about power, and the theory doesn’t ask it.</p>
+          <p>No single theory covered a whole person. Hirschi assumes “conventional” means the same thing for everyone, and he treats mainstream institutions as the only bonds that count. I’d want to add a second question: what are someone’s bonds actually attached to? Jax’s are attached to the club. Raylan’s strongest bond is to the law itself, and it still produces violence.</p>
+          <figure class="dv-fig" aria-labelledby="bonds-cap">
+            <table class="bonds">
+              <thead><tr><th scope="col"><span class="sr-only">Bond</span></th><th scope="col">Jax Teller</th><th scope="col">Raylan Givens</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Attachment<small>who you care about</small></th><td>Family, and the club counts as family</td><td>Built around not becoming his father; keeps others at a distance</td></tr>
+                <tr><th scope="row">Commitment<small>what you&rsquo;d lose</small></th><td>Status, brotherhood, possibly his life</td><td>His badge and his sense of who he is</td></tr>
+                <tr><th scope="row">Involvement<small>where your time goes</small></th><td>Club business, all of it</td><td>The job, all of it</td></tr>
+                <tr><th scope="row">Belief<small>what you think is right</small></th><td>The club&rsquo;s code, not the law</td><td>Justice, not the rules</td></tr>
+                <tr class="key"><th scope="row">Attached to</th><td>The club</td><td>The law itself</td></tr>
+              </tbody>
+            </table>
+            <figcaption id="bonds-cap">Hirschi&rsquo;s four bonds, applied to both characters. Both have strong bonds. What changes the outcome is what the bonds are attached to.</figcaption>
+          </figure>
+          <p>That question turned into a research idea I’d like to pursue, a content analysis of vigilantism on TV that looks at whose violence gets framed as justice. I’d also like to study how conflict gets framed on reality TV depending on a cast member’s race and class. (I’m a reluctant, yet enthusiastic, Housewives fan. What social theory does that fall under?)</p>
+
+          <h2>Where the numbers come from</h2>
+          <p>The biggest thing I took from the part of the class on measurement is that crime numbers aren’t a neutral count. They’re shaped by what gets reported, what police are looking for and which harms get called crime in the first place. When I see a crime statistic now, I want to know where it came from before I believe it.</p>
+          <p>We read an excerpt from <em>The Rich Get Richer and the Poor Get Prison</em>, which argues that the system counts the harms poor people cause and mostly ignores what the wealthy do (unsafe workplaces, pollution). I’ve read Michelle Alexander’s <em>The New Jim Crow</em> more than once, so the argument was familiar. What I took from it this time was about measurement. If the numbers only count certain kinds of harm, they’re always going to confirm who we already assumed the criminals were.</p>
+          <p>The reading I liked most was a study of how white college students talk about their racial “preferences” on Tinder. I have recently divorced friends who are on dating apps right now, and it led to some good conversations about how they present themselves differently depending on the app, and why they won’t join mainstream apps like Tinder. The study takes something people would call “just a preference” and shows the pattern underneath it. Talking with my friends made me think about how much sorting happens before anyone even swipes, and how a choice that feels personal is also a social issue.</p>
+
+          <h2>Who gets to decide</h2>
+          <p>The readings that hit hardest were about institutions. W. E. B. Du Bois wrote about the convict lease system, where the criminal label was used to keep Black people in forced labor after slavery ended, and Southern states and the companies leasing that labor profited from it. Another reading looked at how psychiatry decides which kinds of sex and desire count as disorders, which gives one profession a lot of say over what counts as normal. They’re very different readings, but both show an institution deciding who counts as deviant and then getting to act on it.</p>
+          <p>I see the same pattern in other places. Schools decide which kids are “disruptive,” and that label moves through suspensions, special ed referrals and sometimes school police. Child welfare decides which parents count as neglectful, and poverty often gets read as neglect. Courts do it with cash bail, where the same charge can mean going home or sitting in jail depending on whether you can pay. The news decides whose crowd is a riot and whose is a protest. An institutional label gets written into records that follow people to the next school, the next job, the next court date. In each case, the reaction depends on who holds the power to label, and on what conditions the person was living in when it happened.</p>
+
+          <h2>The kids</h2>
+          <p>Kids never came up in class, but I thought about them the whole semester. I knew the looking-glass self from an earlier sociology class, the idea that we see ourselves the way we think others see us. Putting it next to labeling theory made it easy to see how a label turns into an identity.</p>
+          <p>Kids get labeled all the time, at school and at home, and they have the least power to push back. A kid who keeps hearing that they’re “bad,” gets pulled out of recess, or gets threatened with a call home starts to believe what they see reflected back. Whatever the adult meant by it, the kid is the one who walks away with that picture of themselves.</p>
+          <figure class="dv-fig" aria-labelledby="loop-cap">
+            <ol class="loop">
+              <li><strong>An adult or institution names the behavior</strong><span>&ldquo;Bad,&rdquo; &ldquo;disruptive,&rdquo; &ldquo;defiant&rdquo;</span></li>
+              <li><strong>The label shapes how the kid is treated</strong><span>Pulled from recess, a call home, a referral, a note in the file</span></li>
+              <li><strong>The kid sees it reflected back</strong><span>From teachers, parents, classmates</span></li>
+              <li><strong>The kid&rsquo;s picture of themselves shifts</strong><span>&ldquo;I&rsquo;m the bad kid&rdquo;</span></li>
+              <li><strong>New behavior gets read through the old label</strong><span>Which starts the loop again</span></li>
+            </ol>
+            <figcaption id="loop-cap">How a label turns into an identity: labeling theory and the looking-glass self, put together.</figcaption>
+          </figure>
+          <p>Every time we talked about who gets to define deviance, I thought about youth liberation. Kids are almost the only group whose deviance is defined entirely by the people who hold power over them, and they rarely get a say in the rules they’re punished for breaking.</p>
+
+          <h2>What I’d want people to know</h2>
+          <p>If I could tell the public one thing from this class, I’d have a hard time picking, so I’d give them two. Labeling theory says nothing is deviant on its own. It becomes deviant when someone with power decides it is, and the same behavior can look harmless or criminal depending on who’s doing it. Once a label sticks, it follows people into how they’re treated at school, at work and by the police, and it gets into how they see themselves. Strain theory covers what happens before the label, when people turn to deviance because the normal paths to their goals are blocked.</p>
+          <figure class="dv-fig" aria-labelledby="twoq-cap">
+            <div class="two-q">
+              <div><p class="tq-k">Labeling theory</p><p class="tq-q">Who made the rule, and who is it being used against?</p><p class="tq-x">Nothing is deviant on its own until someone with power decides it is.</p></div>
+              <div><p class="tq-k">Strain theory</p><p class="tq-q">What was going on around the person when they broke it?</p><p class="tq-x">Poverty or an underfunded school shape behavior before anyone gets a label.</p></div>
+            </div>
+            <figcaption id="twoq-cap">Two questions to ask in place of &ldquo;what&rsquo;s wrong with this person?&rdquo;</figcaption>
+          </figure>
+          <p>Most people think of criminals as a certain kind of person, and they think about “bad kids” the same way. Once you stop seeing crime as something built into a person, you have to ask two different questions: who made the rule and who it’s being used against, and what was going on around the person when they broke it. Things like poverty or an underfunded school shape behavior before anyone gets a label. If more people understood that, they might stop asking what’s wrong with the person and start asking what’s wrong with the conditions.</p>
+          <p>I might end up in education or social work, which means working inside some of the institutions that do this labeling. I don’t know yet what it looks like to hold that power and use it differently. That’s what I want to keep studying.</p>
+          <p class="read-full"><a href="writing.html">&larr; All writing</a></p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer footer-signoff" id="contact">
+  <div class="footer-fan" aria-hidden="true"><img src="assets/footer-fan.svg" alt="" width="120" height="64"></div>
+  <div class="wrap footer-center">
+    <img class="footer-mark" src="assets/mark-small.svg" alt="" width="72" height="72">
+    <p class="wordmark footer-name">Anna <span class="dot">&bull;</span> Danielson</p>
+    <p class="footer-tag">Sociology &bull; Child Development &bull; Education</p>
+    <a class="open-chip" href="index.html#open-to-work"><i></i>Open to work</a>
+    <p class="social">
+        <a href="https://www.linkedin.com/in/anna-danielson" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor"/><circle cx="7.5" cy="7.6" r="1.6" fill="#120C2E"/><rect x="6.1" y="10" width="2.8" height="8" fill="#120C2E"/><path d="M11 10h2.7v1.2c.5-.8 1.5-1.4 2.8-1.4 2.2 0 3 1.4 3 3.7V18h-2.8v-4c0-1.1-.3-1.9-1.4-1.9s-1.6.8-1.6 1.9v4H11z" fill="#120C2E"/></svg>
+        </a>
+        <a href="https://www.instagram.com/annadanielson.sf/" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
+        </a>
+        <a href="mailto:annajhoop@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 7l8.5 6.2L20.5 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+    </p>
+    <p class="small land">I live and work on the unceded homeland of the Ramaytush Ohlone,<br>the original peoples of the San Francisco Peninsula.</p>
+    <p class="small land-links"><a href="https://www.ramaytush.org/">Association of Ramaytush Ohlone</a> &middot; <a href="https://ramaytush.kindful.com/?campaign=1199658">Yunakin Land Tax</a> &middot; <a href="https://sogoreate-landtrust.org/">Sogorea Te&rsquo; Land Trust</a> &middot; <a href="https://sogoreate-landtrust.org/shuumi-land-tax/">Shuumi Land Tax</a></p>
+    <p class="small">San Francisco &nbsp;&middot;&nbsp; &copy; 2026 Anna Danielson</p>
+  </div>
+</footer>
+</body>
+</html>
