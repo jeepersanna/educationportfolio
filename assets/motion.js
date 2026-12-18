@@ -43,7 +43,15 @@
     setH(); window.addEventListener('resize', setH);
     // MORE glides down to the page instead of jumping
     var more = document.querySelector('.hero-more'), mainEl = document.getElementById('main');
-    if (more && mainEl) more.addEventListener('click', function (e) { e.preventDefault(); mainEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    if (more && mainEl) more.addEventListener('click', function (e) {
+      e.preventDefault();
+      var from = window.scrollY || 0, to = mainEl.getBoundingClientRect().top + from, dur = 1700, t0 = null, stop = false;
+      function halt() { stop = true; }
+      ['wheel', 'touchstart', 'keydown'].forEach(function (ev) { window.addEventListener(ev, halt, { passive: true, once: true }); });
+      function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+      function step(ts) { if (stop) return; if (!t0) t0 = ts; var k = Math.min(1, (ts - t0) / dur); window.scrollTo(0, from + (to - from) * ease(k)); if (k < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    });
   })();
 
   // Lantern Storm: the home page intro. Plays once per browser session on the home page; the styles it needs travel with it.
