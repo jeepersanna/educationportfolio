@@ -1606,3 +1606,30 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 /* ===== DESIGN PAGE OPENS ON PROJECTS (Dec 18) — removable ===== */
 .ix .ix-intro { max-width: 40rem; margin: 0 0 3rem; font-size: 1.08rem; line-height: 1.7; color: rgba(251,244,232,.86); }
 /* ===== end DESIGN PAGE OPENS ON PROJECTS ===== */
+
+/* ===== DESIGN PAGE A: FEATURED + GRID (Dec 18) — removable ===== */
+/* shared fan + mark */
+.is-fan{position:relative;background:#F3E9D8}.is-fan img{position:absolute;top:50%;left:50%;width:auto!important;height:78%!important;object-fit:contain!important;border-radius:3px;box-shadow:0 12px 28px rgba(18,12,46,.28)}
+.is-fan img:nth-child(1){transform:translate(-50%,-50%) rotate(-12deg) translateX(-34%)}.is-fan img:nth-child(2){transform:translate(-50%,-52%);z-index:2}.is-fan img:nth-child(3){transform:translate(-50%,-50%) rotate(12deg) translateX(34%)}
+.is-mark{display:flex;align-items:center;justify-content:center;background:#120C2E}.is-mark img{width:34%!important;height:auto!important;object-fit:contain!important}
+.da{padding:3.5rem 0 4.5rem}
+.da-intro{max-width:40rem;font-size:1.08rem;line-height:1.7;margin:0 0 2.5rem}
+.da-feat{display:grid;grid-template-columns:1.35fr 1fr;border-radius:18px;overflow:hidden;background:#EEF7EF;color:var(--ink);text-decoration:none;border:1px solid var(--rule)}
+.da-feat .m{aspect-ratio:16/11;overflow:hidden}.da-feat .m img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s}
+.da-feat:hover .m img{transform:scale(1.03)}
+.da-ft{padding:2.4rem 2.2rem;display:flex;flex-direction:column;justify-content:center}
+.da-ft h2{margin:.3rem 0 .7rem;font-weight:300;font-size:clamp(2rem,3.4vw,2.8rem);color:var(--ink)}
+.da-ft p{margin:0 0 1.2rem}
+.da-tag{margin:0;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--teal-ink)}
+.da-go{font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--pink-ink)}
+.da-eb{margin:3.5rem 0 1.2rem}
+.da-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.da-card{display:flex;flex-direction:column;background:#FFFDF9;border:1px solid var(--rule);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:inset 0 4px 0 var(--c);transition:transform .25s,box-shadow .25s}
+.da-card:hover{transform:translateY(-3px);box-shadow:inset 0 4px 0 var(--c),0 14px 30px rgba(18,12,46,.1)}
+.da-card .m{aspect-ratio:4/3;overflow:hidden;margin-top:4px}.da-card .m img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.da-ct{padding:1.1rem 1.2rem 1.4rem}.da-ct h3{margin:.35rem 0 .4rem;font-size:1.25rem;font-weight:400}.da-ct p:last-child{margin:0;font-size:.92rem;opacity:.8}
+.da-cta{margin-top:3.5rem}
+@media(max-width:960px){.da-grid{grid-template-columns:1fr 1fr}.da-feat{grid-template-columns:1fr}}
+@media(max-width:560px){.da-grid{grid-template-columns:1fr}}
+.da-card .m img{object-position:left top}
+/* ===== end DESIGN PAGE A ===== */
