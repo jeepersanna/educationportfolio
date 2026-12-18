@@ -1504,3 +1504,22 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 .motion .hero-full .hero-text { translate: 0 calc(var(--py, 0px) * .75); opacity: calc(1 - var(--pf, 0) * 1.1); }
 .motion .hero-full .hero-more { filter: opacity(calc(1 - var(--pf, 0) * 4)); }
 /* ===== END FULL-SCREEN HOME HEADER ===== */
+
+/* ===== WORK PAGE HEADER (B2, Dec 2026): Open to work beside the title, how-I-work lines below. Remove this block to go back. ===== */
+.b2-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 380px); gap: 2rem 4rem; align-items: start; }
+.b2-open { padding: .35rem 0 .2rem 2rem; border-left: 1px solid rgba(251,244,232,.22); display: flex; flex-direction: column; align-items: flex-start; gap: .85rem; }
+.page-hero .b2-open p { margin: 0; font-size: 1.02rem; line-height: 1.5; color: rgba(251,244,232,.85); }
+.b2-open .open-chip { margin-top: .15rem; }
+.b2-open .open-btns { display: flex; gap: .5rem; flex-wrap: wrap; }
+.b2-open .resume-btn { background: var(--pink); color: var(--ink); padding: .55rem 1rem; font-size: .82rem; }
+.b2-open .resume-btn:hover { background: var(--yellow); color: var(--ink); }
+.b2-open .email-btn { background: transparent; color: var(--cream); border: 1px solid rgba(251,244,232,.4); }
+.b2-open .email-btn:hover { border-color: var(--yellow); color: var(--yellow); background: transparent; }
+.page-hero .how-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin: 2.5rem 0 0; padding-top: 1.75rem; border-top: 1px solid rgba(251,244,232,.18); }
+.page-hero .how-row p { margin: 0; font-size: 1.02rem; line-height: 1.5; color: rgba(251,244,232,.85); max-width: none; }
+.page-hero .how-row .how-k { margin: 0 0 .45rem; font-size: .75rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
+.page-hero .how-row .how-k.pink { color: #FF7DB4; } .page-hero .how-row .how-k.teal { color: #5FDCCF; } .page-hero .how-row .how-k.yellow { color: var(--yellow); }
+.wk-wrap > .wrap > .wk:first-child { margin-top: 2.75rem; }
+@media (max-width: 860px) { .b2-top { grid-template-columns: 1fr; } .b2-open { border-left: 0; padding-left: 0; border-top: 1px solid rgba(251,244,232,.22); padding-top: 1.25rem; } }
+@media (max-width: 760px) { .page-hero .how-row { grid-template-columns: 1fr; } }
+/* ===== END WORK PAGE HEADER ===== */
