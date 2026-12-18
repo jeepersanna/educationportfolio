@@ -1581,3 +1581,8 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 @media(max-width:860px){.tl{grid-template-columns:1fr;gap:1.6rem;padding-left:2.2rem}.tl::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--pink),var(--teal),var(--yellow),var(--pink))}.tl li{padding-top:0}.tl-dot{left:-2.2rem}.tl img{max-width:220px}.ab-intro .land-portrait{width:140px!important;height:140px!important}}
 .wk-wrap:has(> .wrap > .ab-intro) { padding-top: 4.5rem; }
 /* ===== END ABOUT TIMELINE ===== */
+
+/* ===== STARS IN PAGE HEADERS (Dec 2026): the home header's stars, fewer and slower, in every other page header. Remove this block and the small-header lines in motion.js to go back. ===== */
+.ph-sky .st { animation-name: sky-rise-s; }
+@keyframes sky-rise-s { from { transform: translate(0, 0); } to { transform: translate(calc(var(--in, 0px) * .5), var(--rise, -400px)); } }
+/* ===== END STARS IN PAGE HEADERS ===== */

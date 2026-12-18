@@ -6,7 +6,15 @@
 
   // Floating stars in the full-screen home header (settings picked in the header lab, Dec 2026)
   (function () {
-    var sky = document.querySelector('.hero-sky'); if (!sky) return;
+    var sky = document.querySelector('.hero-sky'), small = false, ph = null;
+    // other pages: the same stars, fewer of them, drifting up through the shorter header
+    if (!sky) {
+      ph = document.querySelector('.page-hero'); if (!ph) return;
+      sky = document.createElement('div'); sky.className = 'hero-sky ph-sky'; sky.setAttribute('aria-hidden', 'true');
+      ph.insertBefore(sky, ph.firstChild); small = true;
+      var setRise = function () { sky.style.setProperty('--rise', -(ph.offsetHeight + 80) + 'px'); };
+      setRise(); window.addEventListener('resize', setRise);
+    }
     var SET = { count: 25, opacity: .25, speed: .95, size: 1, burst: .05, glow: 1, fromSides: .35, edges: .4, twinkle: .35, wander: .2, spin: .5 };
     var colors = ['#FF4F9A', '#2EC4B6', '#FFD23F'];
     var s1 = 4, s2 = 11;
@@ -19,7 +27,7 @@
       (b > .05 ? 'M' + f(c - q) + ' ' + f(c - q) + 'L' + f(c + .35) + ' ' + f(c - .35) + 'L' + f(c + q) + ' ' + f(c + q) + 'L' + f(c - .35) + ' ' + f(c + .35) + 'Z ' +
         'M' + f(c + q) + ' ' + f(c - q) + 'L' + f(c + .35) + ' ' + f(c + .35) + 'L' + f(c - q) + ' ' + f(c + q) + 'L' + f(c - .35) + ' ' + f(c - .35) + 'Z ' : '') +
       'M' + f(c + core) + ' ' + c + 'a' + f(core) + ' ' + f(core) + ' 0 1 1 ' + f(-2 * core) + ' 0a' + f(core) + ' ' + f(core) + ' 0 1 1 ' + f(2 * core) + ' 0Z';
-    var n = SET.count, cols = [], k, i;
+    var n = small ? 12 : SET.count, cols = [], k, i;
     for (k = 0; k < n; k++) cols.push(k);
     for (k = n - 1; k > 0; k--) { var j = Math.floor(r2() * (k + 1)), tmp = cols[k]; cols[k] = cols[j]; cols[j] = tmp; }
     var glowF = 'drop-shadow(0 0 ' + SET.glow + 'px currentColor) drop-shadow(0 0 ' + Math.round(SET.glow / 2) + 'px currentColor)';
@@ -28,7 +36,7 @@
       var r = [r1(), r1(), r1(), r1(), r1()];
       var u = (cols[i] + r[0]) / n, m = 2 * u - 1, pushed = (m < 0 ? -1 : 1) * Math.pow(Math.abs(m), 1 - .7 * SET.edges);
       var left = -1 + (pushed + 1) / 2 * 100, bottom = '-60px', drift = 0;
-      if (r2() < SET.fromSides) { var fl = r2() < .5; left = fl ? -4 : 101; bottom = Math.round(r2() * 55) + 'vh'; drift = (fl ? 1 : -1) * Math.round(15 + r2() * 25); }
+      if (r2() < SET.fromSides) { var fl = r2() < .5; left = fl ? -4 : 101; bottom = small ? Math.round(r2() * 70) + '%' : Math.round(r2() * 55) + 'vh'; drift = (fl ? 1 : -1) * Math.round(15 + r2() * 25); }
       var wpx = 18 * SET.size * 1.4 * (.6 + r[1] * .8), dur = (18 + r[2] * 16) / SET.speed, delay = (r[3] * 30) / SET.speed, rot = Math.round(-60 + r[4] * 120);
       var w1 = Math.round((r1() - .5) * 140 * SET.wander), w2 = Math.round((r1() - .5) * 200 * SET.wander), w3 = Math.round((r1() - .5) * 140 * SET.wander);
       var spin = Math.round((r1() - .5) * 540 * SET.spin), wdur = (5 + r1() * 7) / SET.speed, wdelay = r1() * 10, tdur = 1.2 + r1() * 4.8, tdelay = r1() * 6;
