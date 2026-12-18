@@ -41,6 +41,9 @@
     var hdr = document.querySelector('.site-header');
     function setH() { if (hdr) document.documentElement.style.setProperty('--hdr-h', hdr.offsetHeight + 'px'); }
     setH(); window.addEventListener('resize', setH);
+    // MORE glides down to the page instead of jumping
+    var more = document.querySelector('.hero-more'), mainEl = document.getElementById('main');
+    if (more && mainEl) more.addEventListener('click', function (e) { e.preventDefault(); mainEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
   })();
 
   // Lantern Storm: the home page intro. Plays once per browser session on the home page; the styles it needs travel with it.
@@ -577,7 +580,7 @@ html.ls-on { overflow: hidden; }
   var ticking = false;
   function update() {
     var y = window.scrollY || window.pageYOffset;
-    heroes.forEach(function (h) { h.style.setProperty('--py', (y * 0.35).toFixed(1) + 'px'); });
+    heroes.forEach(function (h) { h.style.setProperty('--py', (y * 0.35).toFixed(1) + 'px'); h.style.setProperty('--pf', Math.min(1, y / Math.max(1, h.offsetHeight)).toFixed(3)); });
     var vh = window.innerHeight;
     cards.forEach(function (c) {
       var r = c.getBoundingClientRect();

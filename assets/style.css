@@ -1498,4 +1498,9 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 }
 @media (max-height: 640px) and (min-width: 761px) { .hero-full { min-height: 0; } }
 @media print { .hero-sky, .hero-more { display: none; } .hero-full { min-height: 0; } }
+/* parallax as the page scrolls up: stars hang back most, then the mark, then the words; MORE fades first */
+.motion .hero-full .hero-sky { translate: 0 calc(var(--py, 0px) * 1.9); }
+.motion .hero-full .hero-mark, .motion .hero-full .ls-mark { translate: 0 calc(var(--py, 0px) * 1.2); }
+.motion .hero-full .hero-text { translate: 0 calc(var(--py, 0px) * .75); opacity: calc(1 - var(--pf, 0) * 1.1); }
+.motion .hero-full .hero-more { filter: opacity(calc(1 - var(--pf, 0) * 4)); }
 /* ===== END FULL-SCREEN HOME HEADER ===== */
