@@ -1602,3 +1602,7 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 .wk-c.c-teal li.hl > a { padding: .9rem 0 .7rem; }
 .wk-c.c-teal li.hl .mini-ask { padding: 0; background: none; }
 /* ===== end FEATURED STUDY BOX PADDING ===== */
+
+/* ===== DESIGN PAGE OPENS ON PROJECTS (Dec 18) — removable ===== */
+.ix .ix-intro { max-width: 40rem; margin: 0 0 3rem; font-size: 1.08rem; line-height: 1.7; color: rgba(251,244,232,.86); }
+/* ===== end DESIGN PAGE OPENS ON PROJECTS ===== */
