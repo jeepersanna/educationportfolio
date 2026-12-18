@@ -1579,4 +1579,5 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 @media(max-width:860px){.tl li img,.tl-sprout{width:72px;height:72px;border-radius:50%}}@media(max-width:860px){.tl-sprout{max-width:220px}}
 @media(min-width:861px){.tl{grid-template-rows:auto auto auto}.tl li{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}.tl li img{margin-top:1rem}}
 @media(max-width:860px){.tl{grid-template-columns:1fr;gap:1.6rem;padding-left:2.2rem}.tl::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--pink),var(--teal),var(--yellow),var(--pink))}.tl li{padding-top:0}.tl-dot{left:-2.2rem}.tl img{max-width:220px}.ab-intro .land-portrait{width:140px!important;height:140px!important}}
+.wk-wrap:has(> .wrap > .ab-intro) { padding-top: 4.5rem; }
 /* ===== END ABOUT TIMELINE ===== */
