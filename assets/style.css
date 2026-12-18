@@ -1574,3 +1574,23 @@ body:has(.cs-intro) .cs-work .wrap { max-width: 62rem; }
   .cs-intro .cs-meta { grid-template-columns: 1fr; }
 }
 /* ===== END CENTERED SUBPAGES ===== */
+
+/* ===== WORK OPEN TOP (Dec 2026): the role card leads the page in bold colors. Remove this block to go back. ===== */
+.open-close.open-top { padding: 3rem 0 0; }
+.open-top + .wk-wrap { padding-top: 2.5rem; }
+.open-top .oc-card { position: relative; overflow: hidden; color: var(--cream); border: 0; border-radius: 18px; padding: 2.25rem 2.5rem;
+  background: radial-gradient(120% 160% at 100% 0%, rgba(255,79,154,.55) 0%, rgba(255,79,154,0) 55%), radial-gradient(90% 140% at 0% 100%, rgba(46,196,182,.4) 0%, rgba(46,196,182,0) 60%), var(--indigo);
+  box-shadow: 0 14px 40px -18px rgba(18,12,46,.55); }
+.open-top .oc-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--teal), var(--yellow) 50%, var(--pink)); }
+.open-top .oc-num { border-right-color: rgba(251,244,232,.22); }
+.open-top .oc-num b { color: var(--yellow); }
+.open-top .oc-num span { color: rgba(251,244,232,.78); }
+.open-top .oc-card h2 { color: #fff; font-size: 1.75rem; }
+.open-top .oc-card p { color: rgba(251,244,232,.9); }
+.open-top .oc-card .open-chip { color: var(--cream); border-color: rgba(251,244,232,.4); }
+.open-top .oc-card .resume-btn { background: var(--pink); color: var(--ink); }
+.open-top .oc-card .resume-btn:hover { background: var(--yellow); color: var(--ink); }
+.open-top .oc-card .email-btn { background: transparent; color: var(--cream); border: 1px solid rgba(251,244,232,.45); }
+.open-top .oc-card .email-btn:hover { border-color: var(--teal); color: #fff; }
+@media (max-width: 860px) { .open-top .oc-num { border-bottom: 1px solid rgba(251,244,232,.22); padding-bottom: 1.2rem; } }
+/* ===== END WORK OPEN TOP ===== */
