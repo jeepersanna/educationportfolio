@@ -1505,21 +1505,23 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 .motion .hero-full .hero-more { filter: opacity(calc(1 - var(--pf, 0) * 4)); }
 /* ===== END FULL-SCREEN HOME HEADER ===== */
 
-/* ===== WORK PAGE HEADER (B2, Dec 2026): Open to work beside the title, how-I-work lines below. Remove this block to go back. ===== */
-.b2-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 380px); gap: 2rem 4rem; align-items: start; }
-.b2-open { padding: .35rem 0 .2rem 2rem; border-left: 1px solid rgba(251,244,232,.22); display: flex; flex-direction: column; align-items: flex-start; gap: .85rem; }
-.page-hero .b2-open p { margin: 0; font-size: 1.02rem; line-height: 1.5; color: rgba(251,244,232,.85); }
-.b2-open .open-chip { margin-top: .15rem; }
-.b2-open .open-btns { display: flex; gap: .5rem; flex-wrap: wrap; }
-.b2-open .resume-btn { background: var(--pink); color: var(--ink); padding: .55rem 1rem; font-size: .82rem; }
-.b2-open .resume-btn:hover { background: var(--yellow); color: var(--ink); }
-.b2-open .email-btn { background: transparent; color: var(--cream); border: 1px solid rgba(251,244,232,.4); }
-.b2-open .email-btn:hover { border-color: var(--yellow); color: var(--yellow); background: transparent; }
-.page-hero .how-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin: 2.5rem 0 0; padding-top: 1.75rem; border-top: 1px solid rgba(251,244,232,.18); }
-.page-hero .how-row p { margin: 0; font-size: 1.02rem; line-height: 1.5; color: rgba(251,244,232,.85); max-width: none; }
-.page-hero .how-row .how-k { margin: 0 0 .45rem; font-size: .75rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
-.page-hero .how-row .how-k.pink { color: #FF7DB4; } .page-hero .how-row .how-k.teal { color: #5FDCCF; } .page-hero .how-row .how-k.yellow { color: var(--yellow); }
-.wk-wrap > .wrap > .wk:first-child { margin-top: 2.75rem; }
-@media (max-width: 860px) { .b2-top { grid-template-columns: 1fr; } .b2-open { border-left: 0; padding-left: 0; border-top: 1px solid rgba(251,244,232,.22); padding-top: 1.25rem; } }
-@media (max-width: 760px) { .page-hero .how-row { grid-template-columns: 1fr; } }
-/* ===== END WORK PAGE HEADER ===== */
+/* ===== WORK PAGE C (Dec 2026): numbers inside their panels, Open to work closes the page. Remove this block to go back. ===== */
+.wk-wrap > .wrap > .wk:first-child { margin-top: 0; }
+.wk-stat { margin: 1rem 0 0; font-size: .95rem; line-height: 1.4; opacity: .9; }
+.wk-stat b { font-weight: 300; font-size: 1.9rem; margin-right: .3rem; vertical-align: -.12em; }
+.c-navy .wk-stat b { color: #5FDCCF; } .c-teal .wk-stat b { color: var(--pink-ink); }
+.wk-stat2 { margin-top: .35rem; }
+.open-close { padding: 0 0 4rem; }
+.oc-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1.5rem 2.5rem; background: #fff; border: 1px solid var(--rule); border-top: 4px solid var(--teal); border-radius: 16px; padding: 2rem 2.25rem; }
+.oc-num { padding-right: 2.5rem; border-right: 1px solid var(--rule); }
+.oc-num b { display: block; font-weight: 300; font-size: 3rem; line-height: 1; color: var(--teal-ink); }
+.oc-num span { display: block; max-width: 12rem; margin-top: .4rem; color: var(--muted); font-size: .9rem; line-height: 1.4; }
+.oc-card h2 { margin: .9rem 0 .35rem; font-weight: 400; font-size: 1.6rem; }
+.oc-card p { margin: 0; font-size: 1.05rem; font-weight: 300; }
+.oc-card .open-chip.on-light { color: var(--ink); border-color: rgba(18,12,46,.25); }
+.oc-card .open-btns { display: flex; gap: .6rem; flex-wrap: wrap; }
+.oc-card .resume-btn { background: var(--ink); color: var(--cream); }
+.oc-card .resume-btn:hover { background: var(--pink); color: var(--ink); }
+.oc-card .email-btn { background: transparent; color: var(--ink); border: 1px solid rgba(18,12,46,.3); }
+@media (max-width: 860px) { .oc-card { grid-template-columns: 1fr; } .oc-num { border-right: 0; padding-right: 0; } }
+/* ===== END WORK PAGE C ===== */
