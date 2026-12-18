@@ -1437,3 +1437,7 @@ main > section[aria-labelledby=refs] > .wrap { border-top: 1px solid var(--rule)
 .wk-c h2 { font-size: clamp(1.6rem, 2.6vw, 2.05rem); }
 .wk-c h3 { font-size: clamp(1.35rem, 2.1vw, 1.65rem); }
 /* ===== END VISUAL PASS ===== */
+/* Home: About now comes first, Questions second */
+main > section[aria-labelledby=about]:first-child > .wrap { border-top: 0; padding-top: 0; }
+main > section[aria-labelledby=questions]:not(:first-child)::before { display: none !important; }
+main > section[aria-labelledby=questions]:not(:first-child) > .wrap { border-top: 1px solid var(--rule); padding-top: 3rem; }
