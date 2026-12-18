@@ -64,18 +64,28 @@
     if(document.documentElement.classList.contains('menu-open')){ document.documentElement.classList.remove('menu-open'); tog.setAttribute('aria-expanded','false'); tog.focus(); } else if(open) open.focus(); } });
 })();
 </script>
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero hero-full" aria-labelledby="hero-title">
+  <div class="hero-sky" aria-hidden="true"></div>
   <div class="wrap">
-    <img class="hero-mark" src="assets/mark-lockup-animated.svg" alt="" width="180" height="180">
-    <div>
+    <div class="hero-text">
       <h1 id="hero-title">Anna <span class="dot">&bull;</span> Danielson</h1>
       <p class="tagline">Sociology &bull; Child Development &bull; Education</p>
       <div class="lead">
         <p class="statement">I want schools where families can lean on each other, so we can all be there for all kids.</p>
         <p class="lead-sub">I study how kids and families find room to learn, play, and have a say in San Francisco, and I organize at my kids&rsquo; public school.</p>
       </div>
+      <div class="hero-qs">
+        <p class="hero-qs-label" id="questions">Questions I&rsquo;m working on</p>
+        <ul aria-labelledby="questions">
+          <li><a class="q-pink" href="who-gets-a-say.html">Who gets a say?</a></li>
+          <li><a class="q-teal" href="kids-places.html">Where do kids get to just exist?</a></li>
+          <li><a class="q-yellow" href="about.html">What does freedom need?</a></li>
+        </ul>
+      </div>
     </div>
+    <img class="hero-mark" src="assets/mark-lockup-animated.svg" alt="" width="180" height="180">
   </div>
+  <a class="hero-more" href="#main">More<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
 </section>
 
 <main id="main">
@@ -107,18 +117,6 @@
     </div>
   </section>
 
-  <section class="beliefs" aria-labelledby="questions">
-    <div class="wrap">
-      <p class="eyebrow">Questions I&rsquo;m working on</p>
-      <h2 id="questions" class="sr-only">Questions I&rsquo;m working on</h2>
-      <ul class="belief-list">
-        <li><svg class="b-leaf" viewBox="-10 -32 20 34" width="14" height="24" aria-hidden="true"><path d="M0 0 C-8 -8 -8 -22 0 -30 C8 -22 8 -8 0 0 Z" fill="#FF4F9A"/></svg><p><a href="who-gets-a-say.html">Who gets a say?</a> Families at my kids&rsquo; school are invited to the meetings where budgets and plans get decided. What separates being consulted from having a say?</p></li>
-        <li><svg class="b-leaf" viewBox="-10 -32 20 34" width="14" height="24" aria-hidden="true"><path d="M0 0 C-8 -8 -8 -22 0 -30 C8 -22 8 -8 0 0 Z" fill="#2EC4B6"/></svg><p><a href="kids-places.html">Where do kids get to just exist?</a> Public money pays for programs and supervision. Parents I talk to ask for safe streets and green space. Where does a kid go when no adult has planned anything for them?</p></li>
-        <li><svg class="b-leaf" viewBox="-10 -32 20 34" width="14" height="24" aria-hidden="true"><path d="M0 0 C-8 -8 -8 -22 0 -30 C8 -22 8 -8 0 0 Z" fill="#FFD23F"/></svg><p><a href="about.html">What does freedom need?</a> I grew up homeschooled, free to follow my interests but less free to question what I was told. That tension still shapes how I think about education.</p></li>
-      </ul>
-      <p class="read-full"><a href="philosophy.html">My philosophy of education &rarr;</a></p>
-    </div>
-  </section>
 
 
   <section aria-labelledby="work">
