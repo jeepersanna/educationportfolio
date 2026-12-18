@@ -1594,3 +1594,14 @@ body:has(.cs-intro) .cs-work .wrap { max-width: 62rem; }
 .open-top .oc-card .email-btn:hover { border-color: var(--teal); color: #fff; }
 @media (max-width: 860px) { .open-top .oc-num { border-bottom: 1px solid rgba(251,244,232,.22); padding-bottom: 1.2rem; } }
 /* ===== END WORK OPEN TOP ===== */
+
+/* ===== SECTION PAGES WIDTH (Dec 2026): About, Work, Research, Design, Community, For families and Writing sit in a narrower page, between the posts and the old full width. Remove this block to go back. ===== */
+body:has(.wk-wrap, .wx-wrap, .ix, .project:not(.study)) :is(main, .page-hero) .wrap { max-width: 60rem; }
+body:has(.wk-wrap, .wx-wrap, .ix, .project:not(.study)) .page-hero:not(.nf) .wrap > * { max-width: 44rem; margin-left: 0; margin-right: 0; }
+body:has(.wk-wrap, .wx-wrap, .ix, .project:not(.study)) .land-stand,
+body:has(.wk-wrap, .wx-wrap, .ix, .project:not(.study)) .land-intro { margin-left: 0; margin-right: 0; }
+body:has(.wk-wrap, .wx-wrap, .ix, .project:not(.study)) .land-stand { max-width: 46rem; }
+body:has(.wk-wrap, .wx-wrap, .ix, .project:not(.study)) .project { max-width: 46rem; margin: 0; }
+body:has(.wk-wrap, .wx-wrap, .ix, .project:not(.study)) main .wrap.prose > *:not(.pull) { margin-left: 0; }
+@media (min-width: 861px) { .open-top .oc-card { gap: 1.5rem 2rem; } .open-top .oc-num { padding-right: 2rem; } .open-top .oc-card h2 { white-space: nowrap; } }
+/* ===== END SECTION PAGES WIDTH ===== */
