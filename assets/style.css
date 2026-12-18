@@ -1544,6 +1544,7 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 .open-top .oc-card .email-btn { background: transparent; color: var(--cream); border: 1px solid rgba(251,244,232,.45); }
 .open-top .oc-card .email-btn:hover { border-color: var(--teal); color: #fff; }
 @media (max-width: 860px) { .open-top .oc-num { border-bottom: 1px solid rgba(251,244,232,.22); padding-bottom: 1.2rem; } }
+.open-top + .wk-wrap::before { margin-top: -.5rem; }
 /* ===== END WORK OPEN TOP ===== */
 
 /* ===== SHORTER PAGE SUBTITLES (Dec 2026): the line under each page title wraps sooner. Remove this block to go back. ===== */
