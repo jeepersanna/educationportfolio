@@ -1596,3 +1596,9 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 .wk-c.c-pale .wk-now.cta .em svg { color: var(--teal-ink); }
 .wk-c.c-pale .wk-now.cta a:hover .em { color: var(--teal-ink); }
 /* ===== end DESIGN CARD ON LIGHT ===== */
+
+/* ===== FEATURED STUDY BOX PADDING (Dec 18) — removable ===== */
+.wk-c.c-teal li.hl { padding: 0 1rem 1rem; margin-top: .6rem; border-radius: 10px; }
+.wk-c.c-teal li.hl > a { padding: .9rem 0 .7rem; }
+.wk-c.c-teal li.hl .mini-ask { padding: 0; background: none; }
+/* ===== end FEATURED STUDY BOX PADDING ===== */
