@@ -1586,3 +1586,13 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 .ph-sky .st { animation-name: sky-rise-s; }
 @keyframes sky-rise-s { from { transform: translate(0, 0); } to { transform: translate(calc(var(--in, 0px) * .5), var(--rise, -400px)); } }
 /* ===== END STARS IN PAGE HEADERS ===== */
+
+/* ===== DESIGN CARD ON LIGHT (Dec 18) — removable ===== */
+.wk-stat { display: flex; align-items: baseline; gap: .55rem; }
+.wk-stat b { flex: none; margin-right: 0; vertical-align: 0; line-height: 1; }
+.wk-c.c-pale .wk-stat b { color: var(--pink-ink); }
+.wk-c.c-pale .wk-now.cta a { color: var(--ink); }
+.wk-c.c-pale .wk-now.cta .em { color: var(--pink-ink); }
+.wk-c.c-pale .wk-now.cta .em svg { color: var(--teal-ink); }
+.wk-c.c-pale .wk-now.cta a:hover .em { color: var(--teal-ink); }
+/* ===== end DESIGN CARD ON LIGHT ===== */
