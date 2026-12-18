@@ -1550,3 +1550,33 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 /* ===== SHORTER PAGE SUBTITLES (Dec 2026): the line under each page title wraps sooner. Remove this block to go back. ===== */
 .page-hero:not(.post-hero):not(.nf) .wrap > p:not(.crumb):not(.eyebrow) { max-width: 34rem; margin-top: 1.1rem; font-size: 1.2rem; line-height: 1.55; text-wrap: balance; color: rgba(251,244,232,.88); }
 /* ===== END SHORTER PAGE SUBTITLES ===== */
+
+/* ===== ABOUT TIMELINE (Dec 2026): intro, How I got here, bold Where I stand band. Remove this block (and restore about.html) to go back. ===== */
+.ab-band{position:relative;overflow:hidden;color:var(--cream);padding:4.5rem 0;background:radial-gradient(70% 120% at 100% 0%,rgba(255,79,154,.5) 0%,rgba(255,79,154,0) 60%),radial-gradient(60% 120% at 0% 100%,rgba(46,196,182,.38) 0%,rgba(46,196,182,0) 60%),var(--indigo)}
+.ab-band::after{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--teal),var(--yellow) 50%,var(--pink))}
+.ab-band .eyebrow.on-dark{color:#5FDCCF}
+.ab-big{margin:.6rem 0 1.4rem;max-width:46rem;font-weight:300;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.35;color:#fff;text-wrap:balance}
+.ab-more{color:var(--yellow);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;text-decoration:none}
+.ab-more:hover{color:#fff}
+.ab-intro .land-portrait{width:200px!important;height:200px!important}
+.tl-sec{padding:1rem 0 4rem}
+.tl{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1rem;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--pink),var(--teal),var(--yellow),var(--pink),var(--teal),var(--yellow),var(--pink))}
+.tl li{position:relative;padding-top:2rem}
+.tl-dot{position:absolute;top:0;left:0;width:21px;height:21px;border-radius:50%;background:var(--cream);border:5px solid var(--pink)}
+.tl-teal .tl-dot{border-color:var(--teal)}.tl-yellow .tl-dot{border-color:var(--yellow)}
+.tl-h{margin:0 0 .35rem;font-size:1.25rem;font-weight:400;color:var(--ink);line-height:1.2}
+.tl-pink .tl-h{color:var(--pink-ink)}.tl-teal .tl-h{color:var(--teal-ink)}
+.tl-t{margin:0;font-size:.92rem;line-height:1.45;color:var(--muted)}
+.tl img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;margin-top:.8rem}
+.tl li:last-child .tl-dot{background:var(--pink)}
+.tl-sprout{aspect-ratio:1;border-radius:12px;margin-top:.8rem;background:#FFE3EE;display:grid;place-items:center}.tl .tl-sprout img{width:64%;height:auto;aspect-ratio:auto;object-fit:contain;margin:0;border-radius:0}
+@media(min-width:861px){.tl-sprout{margin-top:1rem}}
+/* photos as a quiet set: small circles, softened color */
+@media(min-width:861px){.tl li img,.tl-sprout{width:84px;height:84px;aspect-ratio:1;border-radius:50%;margin-top:1rem}}
+.tl li img{filter:saturate(.85);transition:filter .3s}.tl li:hover img{opacity:1}.tl .tl-sprout img{filter:none;opacity:1}.tl li:hover img{filter:none}
+.tl-sprout{background:transparent;border:1.5px dashed rgba(255,79,154,.45)}
+@media(max-width:860px){.tl li img,.tl-sprout{width:72px;height:72px;border-radius:50%}}@media(max-width:860px){.tl-sprout{max-width:220px}}
+@media(min-width:861px){.tl{grid-template-rows:auto auto auto}.tl li{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}.tl li img{margin-top:1rem}}
+@media(max-width:860px){.tl{grid-template-columns:1fr;gap:1.6rem;padding-left:2.2rem}.tl::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--pink),var(--teal),var(--yellow),var(--pink))}.tl li{padding-top:0}.tl-dot{left:-2.2rem}.tl img{max-width:220px}.ab-intro .land-portrait{width:140px!important;height:140px!important}}
+/* ===== END ABOUT TIMELINE ===== */
