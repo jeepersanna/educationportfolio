@@ -1547,5 +1547,5 @@ html.ls-on .hero-sky, .hero-sky.wait { opacity: 0; }
 /* ===== END WORK OPEN TOP ===== */
 
 /* ===== SHORTER PAGE SUBTITLES (Dec 2026): the line under each page title wraps sooner. Remove this block to go back. ===== */
-.page-hero:not(.post-hero):not(.nf) .wrap > p:not(.crumb):not(.eyebrow) { max-width: 30rem; }
+.page-hero:not(.post-hero):not(.nf) .wrap > p:not(.crumb):not(.eyebrow) { max-width: 34rem; margin-top: 1.1rem; font-size: 1.2rem; line-height: 1.55; text-wrap: balance; color: rgba(251,244,232,.88); }
 /* ===== END SHORTER PAGE SUBTITLES ===== */
